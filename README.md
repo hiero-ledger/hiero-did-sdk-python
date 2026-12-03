@@ -175,7 +175,7 @@ cred_def_registration_result = await registry.register_cred_def(cred_def, issuer
 
 ## Configuration
 
-At the moment, SDK comes with following configuration capabilities:
+At the moment, SDK provides following configuration capabilities:
 
 - Hedera Client configuration
 - Cache implementation (optional)
